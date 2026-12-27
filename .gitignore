@@ -1,0 +1,14 @@
+# media lives outside the repo, see media/README.md
+takes
+fonts
+out
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.jpg
+*.png
+*.ttf
+media/private*
+__pycache__
+.DS_Store
