@@ -1,7 +1,7 @@
 # Make an episode
 
 1. **Write the joke in five lines.** Who, what is wrong, what she tries, the surprise, the last line. One object runs through it (the paper, the tea, the pot). Someone who has seen nothing else must get it.
-2. **Write the talk** in everyday Tehran Persian, 75 words at most for 30 seconds. Every reply grabs a word from the line before. Follow the [rhythm formula](rhythm.md), and check that every answer opens a new question ([open loops](loops.md)).
+2. **Write the talk** in everyday Tehran Persian, 65 words at most for 30 seconds ([why](ten-x.md)). Every reply grabs a word from the line before. Follow the [rhythm formula](rhythm.md), and check that every answer opens a new question ([open loops](loops.md)).
 3. **Add every new word** with its exact sound to `tools/syl.py`.
 4. **Get it approved** before filming.
 5. **Film the kitchen.** Two long takes of 16 to 22 seconds, everyone's lines in one prompt, four tries each. See [prompting](prompting.md).
@@ -17,6 +17,7 @@
    ```
 10. **Fix what fails with another whole take.** Then show it.
 11. **Save what you learned** in the guides and in `episodes/epN.md`.
+12. **After posting, write down the numbers** in [series/metrics.md](../series/metrics.md) at 24 hours and 7 days, and compare with [the 10x guide](ten-x.md).
 
 ## A cut is ready when
 

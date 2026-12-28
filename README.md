@@ -15,13 +15,14 @@ This repo holds everything needed to make the next episode: the story, the rules
 5. [Open loops](guides/loops.md): why people stay to the end.
 6. [Picture](guides/picture.md): faces, anime, camera, light.
 7. [Prompting the video model](guides/prompting.md)
+8. [Finding the next 10x](guides/ten-x.md): what the best episode did, and the [numbers](series/metrics.md) for each one.
 
 ## What is where
 
 | Folder | What it holds |
 |---|---|
 | `guides/` | The rules. If two notes ever disagree, the guide wins. |
-| `series/` | [All 30 episodes](series/30-episodes.md) |
+| `series/` | [All 30 episodes](series/30-episodes.md) and [the numbers](series/metrics.md) |
 | `episodes/` | Script, prompts, edit plan and feedback for each finished episode |
 | `tools/` | The editor and the checks |
 | `page/` | The timeline page |
@@ -34,7 +35,7 @@ This repo holds everything needed to make the next episode: the story, the rules
 | 1 | [Thirty days](episodes/ep1.md) | Approved. The model for all the others. |
 | 2 | [The tea](episodes/ep2.md) | Approved |
 | 3 | [The pot](episodes/ep3.md) | Version 9, waiting for a verdict |
-| 4 | [The photo](episodes/ep4.md) | Three versions, waiting for a verdict |
+| 4 | [The photo](episodes/ep4.md) | Posted, version A. **10x: 93,508 views in 11 hours** |
 | 5 to 30 | [Planned](series/30-episodes.md) | |
 
 ## Setup

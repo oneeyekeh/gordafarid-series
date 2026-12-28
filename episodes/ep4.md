@@ -1,11 +1,13 @@
 # Episode 4: The photo
 
-**Three versions, waiting for a verdict.** Sohrab was five when his father got lost. All he remembered was the helmet, so he drew it, to find him. Everybody sees a cat. Only Manizheh sees a helmet, because she has seen the photo.
+**10x. Version A is posted: 93,508 views in about 11 hours, average watch 27 of 28.5 seconds** (usually 12). See [the numbers](../series/metrics.md) and [why we think it worked](../guides/ten-x.md).
+
+Sohrab was five when his father got lost. All he remembered was the helmet, so he drew it, to find him. Everybody sees a cat. Only Manizheh sees a helmet, because she has seen the photo.
 
 | Version | What it tests | Length |
 |---|---|---|
 | **B**, Persian | [Open loops](../guides/loops.md), from the retention video: it opens on the odd fact, then goes back and explains it | 27 s |
-| **A**, Persian | The same story strictly in time order, in a wider frame | 28 s |
+| **A**, Persian, **the posted one** | The same story strictly in time order, in a wider frame | 28 s |
 | **English** | Version B in English | 26 s |
 
 ## Version B
@@ -59,7 +61,7 @@
 | Try | What changed | Verdict |
 |---|---|---|
 | 1 | A drawing, a payday, a photo in an envelope and a cat at the end | "The story is a bit disorganized, hard to flow", all three |
-| 2 | One straight story about one drawing. Payday, envelope and the last cat are gone | Waiting |
+| 2 | One straight story about one drawing. Payday, envelope and the last cat are gone | Version A posted, 10x. B and English not posted |
 
 ## What we learned making it
 
