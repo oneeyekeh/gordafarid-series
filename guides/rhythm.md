@@ -27,6 +27,8 @@ This is about timing only. We never copy anyone's jokes or voice.
 | Our episode 3, version 6: too choppy | 32% | 0.43 s | 4 s |
 | Our episode 3, version 7: words rushed | 14% | 0.26 s | 9 s |
 | Our episode 3, version 9 | 19% | 0.23 s | 7 s |
+| Our episode 4, version B | 20% | 0.27 s | 5 s |
+| Our episode 4, version A | 20% | 0.26 s | 5 s |
 
 How Modiri does it: a quick flat setup, his one long pause (0.9 s) just before he introduces the character, then unbroken runs through the plan, a 0.3 s hold, and a slow, high, acted landing. His pitch climbs about 8 semitones while the loudness stays level.
 

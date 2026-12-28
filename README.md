@@ -2,7 +2,7 @@
 
 A 30-episode vertical video series in Persian. A modern retelling of Gordafarid from the *Shahnameh*: she has 30 days to save her building, and 30 episodes to change the ending of a thousand-year-old book.
 
-Three roommates tell the story to a phone in their kitchen. Every few lines, the picture jumps into silly anime. Each episode is a complete joke of 35 to 45 seconds.
+Three roommates tell the story to a phone in their kitchen. Every few lines, the picture jumps into silly anime. Each episode is a complete joke of 25 to 45 seconds.
 
 This repo holds everything needed to make the next episode: the story, the rules we learned, the scripts, the edit plans and the checks. The videos live elsewhere, see [media](media/README.md).
 
@@ -12,8 +12,9 @@ This repo holds everything needed to make the next episode: the story, the rules
 2. [Story and characters](guides/story.md)
 3. [Persian](guides/persian.md): how it should sound, and the pronunciation check.
 4. [Comedy rhythm](guides/rhythm.md): the formula and what we measured.
-5. [Picture](guides/picture.md): faces, anime, camera, light.
-6. [Prompting the video model](guides/prompting.md)
+5. [Open loops](guides/loops.md): why people stay to the end.
+6. [Picture](guides/picture.md): faces, anime, camera, light.
+7. [Prompting the video model](guides/prompting.md)
 
 ## What is where
 
@@ -33,7 +34,8 @@ This repo holds everything needed to make the next episode: the story, the rules
 | 1 | [Thirty days](episodes/ep1.md) | Approved. The model for all the others. |
 | 2 | [The tea](episodes/ep2.md) | Approved |
 | 3 | [The pot](episodes/ep3.md) | Version 9, waiting for a verdict |
-| 4 to 30 | [Planned](series/30-episodes.md) | |
+| 4 | [The photo](episodes/ep4.md) | Three versions, waiting for a verdict |
+| 5 to 30 | [Planned](series/30-episodes.md) | |
 
 ## Setup
 

@@ -21,6 +21,7 @@
 - **Stands alone, like a sitcom.** Its own setup, surprise and punchline. The link to other episodes is a bonus: a prop or a wink in the last line.
 - **Says who and what in the first line:** «این سهراب، یه شب تا صبح پشتِ درِ خونه‌م وایساد، فقط واسه یه چایی!»
 - **One conversation, not a list of lines.** If a line can go without breaking the next one, rewrite it.
+- **One straight line.** Tell it in the order it happened: one object, one running joke, one turn. After the hook, go back once and then only forward. Every line must follow from the line before it: if you can swap two lines, the story is not tight yet. The first episode 4 had a drawing, a payday, an envelope and a cat, jumped between four times, and nobody could follow it.
 - **Plants something early and pays it off at the end.** In episode 3, «پیداش کرده بودم!» comes back as the last line.
 - **Shape:** hook in the first 2 seconds, about 7 seconds of kitchen, then anime and kitchen in turns, a small smile, "continued in the next episode".
 - **Running jokes:** Sohrab dies in the original book and keeps mentioning it. Manizheh defends her shoes. Gordafarid says she had a plan.

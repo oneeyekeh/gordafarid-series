@@ -27,7 +27,8 @@ def parts(f):
     while end-s>6.2:
         c=[x for x in g if s+3<x[0]<s+6.2] or [x for x in g if x[0]>s+2][:1]
         if not c: break
-        x=max(c,key=lambda q:q[1])[0]; out.append((s,x)); s=x
+        lone=lambda q:any(0<q[0]-o[0]<.75 for o in g)   # a cut here would leave one tiny word alone at the end, where Whisper drops it
+        x=max(c,key=lambda q:q[1]-(.15 if lone(q) else 0))[0]; out.append((s,x)); s=x
     return out+[(s,end)],db,dt
 def align(exp,got):
     """exp: list of words (sounds); got: heard string. Returns cost per word and what was heard for it."""
@@ -51,13 +52,22 @@ def align(exp,got):
     return np.array([cost[k]/max(2,len(exp[k])) for k in range(len(exp))]),h
 def test(f,s,quiet=False):
     W=script(s); E=[L.get(w,'?') for w in W]; miss=[w for w in W if w not in L]; assert not miss,('add to syl.py',miss)
-    P,db,dt=parts(f); J=[]; tag=re.sub(r'\W','_',f); os.makedirs('out/m',exist_ok=True)
-    for k,(a,b) in enumerate(P):
-        for v,sp in ((0,1),(1,.88)):
-            w=f'out/m/{tag}-{k}{v}.wav'; subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{a:.3f}','-to',f'{b:.3f}','-i',f,'-af',f'atempo={sp},adelay=250,apad=pad_dur=1','-ar','16000','-ac','1',w],stdin=subprocess.DEVNULL); J.append((w,'tg'))
-        J.append((J[-2][0],'fa'))
-    with TP(2) as x: H=list(x.map(lambda j:hear(*j),J))
-    t1,t2,fa=[H[i::3] for i in range(3)]
+    P,db,dt=parts(f); tag=re.sub(r'\W','_',f); os.makedirs('out/m',exist_ok=True)
+    def listen(Q):
+        J=[]
+        for a,b in Q:
+            for v,sp in ((0,1),(1,.88)):
+                w=f'out/m/{tag}-{a:.2f}-{v}.wav'; subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{a:.3f}','-to',f'{b:.3f}','-i',f,'-af',f'atempo={sp},adelay=250,apad=pad_dur=1','-ar','16000','-ac','1',w],stdin=subprocess.DEVNULL); J.append((w,'tg'))
+            J.append((J[-2][0],'fa'))
+        with TP(2) as x: H=list(x.map(lambda j:hear(*j),J))
+        return [H[i:i+3] for i in range(0,len(H),3)]
+    H=dict(zip(P,listen(P)))
+    # Whisper sometimes skips most of a part. If the Tajik hearing is under half as long as the Persian one, hear that part again in two halves.
+    def half(a,b):
+        i,j=int((a+1)/dt),int((b-1)/dt); q=np.convolve(db[i:j],np.ones(11)/11,'same'); m=(i+int(np.argmin(q)))*dt; return [(a,m),(m,b)]
+    for q in [q for q in P if q[1]-q[0]>3 and max(len(tg(x)) for x in H[q][:2])<.8*len(norm(H[q][2]))]:
+        n=half(*q); H.update(zip(n,listen(n))); k=P.index(q); P[k:k+1]=n
+    t1,t2,fa=[[H[q][i] for q in P] for i in range(3)]
     r=[align(E,' '.join(tg(x) for x in t)) for t in (t1,t2)]
     cost=np.minimum(r[0][0],r[1][0]); best=[r[0][1][k] if r[0][0][k]<=r[1][0][k] else r[1][1][k] for k in range(len(W))]
     bad=[(W[k],E[k],best[k],round(cost[k],2)) for k in range(len(W)) if cost[k]>=FAILWORD]

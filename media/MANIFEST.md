@@ -6,8 +6,21 @@ Put them in `takes/`. "1080" files are the same take, sharpened. The fingerprint
 |---|---|---|---|
 | `anime-paper.mp4` | ep1 anime, the paper | 0.9 MB | `8c930ca8619e` |
 | `anime1.mp4` | ep1 anime | 20.9 MB | `a9b13ecde9f4` |
-| `beat-52.mp3` | music, ep3 | 1.7 MB | `5b7421380353` |
+| `beat-52.mp3` | music, ep3 and ep4 | 1.7 MB | `5b7421380353` |
 | `beat-long.mp3` | music, ep1 and ep2 | 1.2 MB | `4cadd9e75af1` |
+| `e4an2.mp4` | ep4 anime | 18.2 MB | `7489bff28751` |
+| `e4v2a1-2-1080.mp4` | ep4 A talk, part 1, 1080p | 53.4 MB | `57e4d26db9b9` |
+| `e4v2a1-2.mp4` | ep4 A talk, part 1 | 12.2 MB | `d564379dfb80` |
+| `e4v2a2-1-1080.mp4` | ep4 A talk, part 2, 1080p | 56.3 MB | `02cedf18b732` |
+| `e4v2a2-1.mp4` | ep4 A talk, part 2 | 11.1 MB | `4a9663fe7e5e` |
+| `e4v2b1-2-1080.mp4` | ep4 B talk, part 1, 1080p | 53.3 MB | `95238e09a725` |
+| `e4v2b1-2.mp4` | ep4 B talk, part 1 | 14.8 MB | `68072917dd04` |
+| `e4v2b2-1-1080.mp4` | ep4 B talk, part 2, 1080p | 56.1 MB | `cbcb0569d129` |
+| `e4v2b2-1.mp4` | ep4 B talk, part 2 | 13.9 MB | `4409170de7c8` |
+| `e4v2en1-3-1080.mp4` | ep4 English talk, part 1, 1080p | 50.5 MB | `68854ce42d5e` |
+| `e4v2en1-3.mp4` | ep4 English talk, part 1 | 13.6 MB | `ae024379f6db` |
+| `e4v2en2-1-1080.mp4` | ep4 English talk, part 2, 1080p | 53.4 MB | `015d11849dd2` |
+| `e4v2en2-1.mp4` | ep4 English talk, part 2 | 12.9 MB | `8d39575401f1` |
 | `ef3-1080.mp4` | ep3 ending, 1080p | 14.4 MB | `f11004c3b4cb` |
 | `ef3.mp4` | ep3 ending | 12.3 MB | `e1318b0c4c29` |
 | `fa-e1.mp4` | ep1 ending | 14.3 MB | `0ed0043ae51a` |

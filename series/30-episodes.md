@@ -103,21 +103,26 @@ One building, thirty days. This is the scene the book gave her. Orange numbers m
 
 **In the condo**
 
-- **Sohrab:** Next morning, payday.
-- **Manizheh:** You’re welcome.
-- **Sohrab:** Everybody gets money. I get money and a photo.
+- **Gordafarid:** This guy has seven cats, because his dad got lost!
+- **Manizheh:** How is that connected?
+- **Sohrab:** I only remembered his helmet!
 
-**Flashback.** Manizheh pays the crew in envelopes. Everyone counts money. Sohrab’s has an old photo in it: a rider in a tiger-striped helmet. From his pocket he takes a drawing he made as a small boy. Same helmet.
+**Flashback.** At five he draws his father’s tiger-striped helmet, to find him. He shows it at every door. Everyone sees a cute cat, so everyone gives him a cat. Seven times.
 
 | Opens on | Held back | Ends on |
 |---|---|---|
-| Sohrab’s smile fading into wonder. | What is in the envelope. | His palm, flat over the pocket. |
+| The drawing, held up very seriously. | How Manizheh can see it is a helmet. | A rider in a tiger helmet, turning his head. |
 
 **Back in the condo**
 
-- **Sohrab:** That helmet belongs to my dad.
-- **Gordafarid:** And who already knew that?
-- *They both turn to Manizheh. She slides out of frame.*
+- **Manizheh:** Obviously it’s a helmet.
+- **Sohrab:** Finally! Somebody gets it!
+- **Gordafarid:** How did you know?
+- **Manizheh:** I’ve seen the photo.
+- **Sohrab:** The photo of my dad?
+- **Manizheh:** My tea’s gone cold.
+- *She leaves.*
+- **Gordafarid:** She knows his dad!
 
 ### 5. Nobody goes out
 
@@ -240,7 +245,7 @@ The book is finished with her. She has 24 days left, and the boy outside is not 
 
 | Opens on | Held back | Ends on |
 |---|---|---|
-| His face, full of hope. | The photo. We see it after her face changes. | He knows she is lying. He thanks her anyway, with the same small nod he gave for the envelope. |
+| His face, full of hope. | His drawing. We see it after her face changes. | He knows she is lying. He thanks her anyway, with a small nod. |
 
 **Back in the condo**
 

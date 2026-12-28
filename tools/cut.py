@@ -55,7 +55,7 @@ chrome=os.environ.get('CHROME') or sorted(glob.glob(os.path.expanduser('~/.cache
 def cap(i):
     s,e,k,t=E.CAPS[i]; p=f'{tmp}/{i:02d}'
     h=(f"""<!doctype html><meta charset=utf-8><style>@font-face{{font-family:V;src:url(file://{os.path.abspath('fonts/Vazirmatn.ttf')});font-weight:100 900}}
-html,body{{margin:0;background:transparent}}div{{position:absolute;left:90px;right:90px;top:{getattr(E,'CAPTOP',1290)}px;height:230px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 70px/1.25 V;color:{col[k]};direction:rtl;text-wrap:balance;-webkit-text-stroke:14px #14110f;paint-order:stroke fill;text-shadow:0 4px 14px rgba(0,0,0,.45)}}</style><div><span>{html.escape(t)}</span></div>""")
+html,body{{margin:0;background:transparent}}div{{position:absolute;left:90px;right:90px;top:{getattr(E,'CAPTOP',1290)}px;height:230px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 70px/1.25 V;color:{col[k]};direction:{getattr(E,'DIR','rtl')};text-wrap:balance;-webkit-text-stroke:14px #14110f;paint-order:stroke fill;text-shadow:0 4px 14px rgba(0,0,0,.45)}}</style><div><span>{html.escape(t)}</span></div>""")
     if os.path.exists(p+'.png') and os.path.exists(p+'.html') and open(p+'.html',encoding='utf-8').read()==h: return   # unchanged caption: reuse
     open(p+'.html','w',encoding='utf-8').write(h)
     run([chrome,'--headless','--no-sandbox','--allow-file-access-from-files','--hide-scrollbars','--default-background-color=00000000',f'--user-data-dir=/tmp/chr-{os.getpid()}-{i}',f'--window-size={W},{H}','--virtual-time-budget=800',f'--screenshot={os.path.abspath(p)}.png','file://'+os.path.abspath(p)+'.html'],check=True)

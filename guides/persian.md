@@ -23,6 +23,7 @@ Everyday Tehran speech, relaxed, words running into each other. Never read out w
 | برد، بردم | bord, bordam | bard |
 | فکر کردم | fekr kardam | feker |
 | هدیه‌ست | hedyast | |
+| پاکتو این | paketo in. Never «پاکتا رو این», the "ro" turns into "raa" | paketaa raa in |
 
 ## The pronunciation check
 

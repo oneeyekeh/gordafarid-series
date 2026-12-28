@@ -11,6 +11,8 @@
 
 ## Seven things that make a face real
 
+**Make every start picture straight from the character sheets,** never by editing an already edited picture: each edit makes the skin smoother.
+
 Pick what fits the shot, and put it in both the reference picture and the prompt. Never smooth, never beautify.
 
 1. **Pillow creases:** pink-red lines pressed into the cheek, fine red capillaries in the white of the eye.
@@ -21,6 +23,8 @@ Pick what fits the shot, and put it in both the reference picture and the prompt
 6. **Flyaway hairs,** baby hairs at the temples, peach fuzz glowing on the cheek.
 7. **Caught mid-moment:** weight on one elbow, head tilted, half a smirk. Never a pose.
 
+**Sharpen halfway.** `tools/sharpen.sh` mixes the sharpened video with the original and adds light grain. Sharpening alone flattens skin.
+
 ## The anime
 
 - Same three people, same clothes, drawn. Thick ink lines, flat two-tone color, halftone, hot orange against deep teal, burgundy, yellow.
@@ -28,6 +32,7 @@ Pick what fits the shot, and put it in both the reference picture and the prompt
 - It acts out exactly what the voice says at that second.
 - **Bodies must add up.** Every leg and hand joins a body. If someone lies down or is half hidden, write "his legs are outside the frame and never appear".
 - She never holds a thing before she gets it.
+- Ask for no number plates, and check that a prop (like the drawing) looks the same in every shot. Swap in the second try if it changes.
 - An object can carry us in and out: her real tea glass becomes the drawn one.
 
 ## Staging, light and sound
