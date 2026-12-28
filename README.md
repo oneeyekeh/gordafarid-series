@@ -53,4 +53,6 @@ python3 tools/cut.py ep3     # makes out/ep3.mp4
 bash tools/check.sh ep3      # every check, about a minute
 ```
 
-There is no license yet, so the story, scripts and characters stay with their author.
+## License
+
+**Ask me first.** All rights reserved: you can read this repo, but you need my permission to copy, change or use anything in it. See [LICENSE.md](LICENSE.md).
