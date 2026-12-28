@@ -18,7 +18,7 @@ Persian talk is filmed with **Muse Video 2** (720p, vertical), then sharpened to
 - Asking for fast talk. The words run together.
 - Full vowel marks, Latin spelling and capitals on every line. It reads word by word with the wrong stress.
 - Splitting a word into slow beats («قابلمه»). It adds a vowel.
-- The name «سهراب» early in the script. It says "Sahrab". Open with «این،» and a look.
+- The name «سهراب» early in the script. It says "Sahrab". Open with «این،» and a look. Write it as «این سُهراب» and add: "the name سُهراب is SOH-rob: the first vowel is a clear round o, never a".
 - "The language" left out. It slips into English.
 - Two reference videos at once.
 - Patching single words from other takes, or another voice on top.

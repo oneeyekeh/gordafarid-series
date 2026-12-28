@@ -4,7 +4,7 @@ PARTS: (take, start, end, pauses, anime, lines), all in take time.
   anime  [(from, to, file, in, out[, 0 = mute])]   laid over the talk; a pause may fall inside it
   lines  [(from, to, who, text)]
 CLOSE: {(take, time): (zoom, centre x, centre y)}   a closer look at whoever speaks, from that shot until the next cut
-END: (file, in, seconds, speed, text)"""
+END: (file, in, seconds, speed, text), or None for a plain selfie with no end card"""
 import os
 def src(n): return f'takes/{n}.mov' if os.path.exists(f'takes/{n}.mov') else f'takes/{n}.mp4'
 def hd(n): return f'takes/{n}-1080.mp4' if os.path.exists(f'takes/{n}-1080.mp4') else src(n)
@@ -33,6 +33,7 @@ def build(PARTS,CLOSE,END):
         if e-cur>.02: kit(cur,e)
         for a,b,k,w in lines: CAPS.append((round(at(a),2),round(at(b,False),2),k,w))
         T=at(e)
-    f,i,d,sp,text=END; SEGS.append((f,i,i+d*sp,sp,-17)); CAPS.append((round(T+.05,2),round(T+d-.1,2),'a',text)); T+=d
+    if END:
+        f,i,d,sp,text=END; SEGS.append((f,i,i+d*sp,sp,-17)); CAPS.append((round(T+.05,2),round(T+d-.1,2),'a',text)); T+=d
     assert abs(T-now())<.03,(T,now())
     return SEGS,VO,CAPS,ZOOM,T
