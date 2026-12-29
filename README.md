@@ -37,6 +37,7 @@ This repo holds everything needed to make the next episode: the story, the rules
 | 3 | [The pot](episodes/ep3.md) | Version 9, waiting for a verdict |
 | 4 | [The photo](episodes/ep4.md) | Posted, version A. **10x: 93,508 views in 11 hours** |
 | Break | [Four phone selfies](episodes/break1.md) | Posted as trials, waiting for numbers |
+| Break 2 | [Drawing episode 5](episodes/break2.md) | Approved |
 | 5 to 30 | [Planned](series/30-episodes.md) | |
 
 ## Setup
