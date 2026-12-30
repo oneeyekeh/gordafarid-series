@@ -16,6 +16,7 @@ This repo holds everything needed to make the next episode: the story, the rules
 6. [Picture](guides/picture.md): faces, anime, camera, light.
 7. [Prompting the video model](guides/prompting.md)
 8. [Finding the next 10x](guides/ten-x.md): what the best episode did, and the [numbers](series/metrics.md) for each one.
+9. [Make a trailer](guides/trailer.md): short wordless films that advertise the series.
 
 ## What is where
 
@@ -24,6 +25,7 @@ This repo holds everything needed to make the next episode: the story, the rules
 | `guides/` | The rules. If two notes ever disagree, the guide wins. |
 | `series/` | [All 30 episodes](series/30-episodes.md) and [the numbers](series/metrics.md) |
 | `episodes/` | Script, prompts, edit plan and feedback for each finished episode |
+| `trailers/` | Trailers: story, prompts and edit plan |
 | `tools/` | The editor and the checks |
 | `page/` | The timeline page |
 | `media/` | A list of the videos and pictures, not the files |
@@ -39,6 +41,12 @@ This repo holds everything needed to make the next episode: the story, the rules
 | Break | [Four phone selfies](episodes/break1.md) | Posted as trials, waiting for numbers |
 | Break 2 | [Drawing episode 5](episodes/break2.md) | Approved |
 | 5 to 30 | [Planned](series/30-episodes.md) | |
+
+## Trailers
+
+| # | Trailer | Status |
+|---|---|---|
+| 1 | [The whole series in 40 seconds](trailers/trailer1.md) | Approved |
 
 ## Setup
 

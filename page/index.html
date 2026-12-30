@@ -35,8 +35,8 @@ nav div{display:flex;gap:26px}
 nav a{flex:none;color:var(--on);text-decoration:none;font-size:15px;line-height:48px}
 nav a:hover{color:var(--hair)}
 
-#who{padding-block:clamp(40px,6vw,80px)}
-#who h2,section h2{font-size:clamp(32px,5vw,52px)}
+#trailer,#who{padding-block:clamp(40px,6vw,80px)}
+#trailer h2,#who h2,section h2{font-size:clamp(32px,5vw,52px)}
 .cast{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 44px;align-items:center;margin-top:40px}
 .cast img{width:100%}
 .cast h3{font-size:36px;padding:0}
@@ -128,6 +128,11 @@ li{padding-left:76px}
 <nav aria-label="Parts of the story"><div class="in" id="nav"></div></nav>
 
 <main>
+<div id="trailer"><div class="in">
+<h2>Trailer</h2>
+<p>The whole series in 40 seconds. Nobody talks. Short films like this one advertise the series.</p>
+<video src="trailer-1.mp4" poster="trailer-1.jpg" controls playsinline preload="none" aria-label="Trailer 1, 40 seconds, anime, no talking"></video>
+</div></div>
 <div id="who"><div class="in">
 <h2>Who is who</h2>
 <div class="cast"><img src="sheet-gordafarid.jpg" alt="Character sheet: orange-haired woman in a ripped denim jacket" width="1500" height="850"><div>
@@ -281,7 +286,7 @@ const condo=[["<p><b class=\"g\">Gordafarid</b> Everyone asks how we ended up li
 let n=0;
 document.getElementById('acts').innerHTML=acts.map(a=>`<section id="${a.id}"><div class="in"><div class="act"><h2>${a.t}</h2><p>${a.d}</p><p class="look"><b>Light:</b> ${a.look}</p><figure><img src="${a.img}" alt="${a.alt}" width="736" height="1300" loading="lazy"><figcaption>${a.cap}</figcaption></figure></div><ol>${a.e.map(e=>`<li${e.k?' class="key"':''} id="ep-${++n}"><span class="n">${n}</span><h3>${e.t}</h3><div class="chat"><h4>In the condo</h4>${condo[n-1][0]}</div><h4>Flashback</h4><p>${e.p}</p>${e.q?`<p class="say">${e.q}</p>`:''}<dl class="beats"><dt>Opens on</dt><dd>${e.o}</dd><dt>Held back</dt><dd>${e.h}</dd><dt>Ends on</dt><dd>${e.l}</dd></dl><div class="chat"><h4>Back in the condo</h4>${condo[n-1][1]}</div>${e.v?`<div class="vids">${e.v.map(([f,l])=>`<figure><video controls playsinline preload="metadata" poster="${f}.jpg" src="${f}.mp4" aria-label="Episode ${n}, ${l}"></video><figcaption>${l}</figcaption></figure>`).join('')}</div>`:''}${e.b?`<p class="book">In the Shahnameh: ${e.b}</p>`:''}</li>`).join('')}</ol></div></section>`).join('');
 let s=1;
-document.getElementById('nav').innerHTML='<a href="#who">Who is who</a><a href="#condo">The condo</a><a href="#style">The style</a><a href="#persian">Persian</a><a href="#rhythm">Comedy rhythm</a>'+acts.map(a=>{const r=`<a href="#${a.id}">${a.t}, ${s} to ${s+a.e.length-1}</a>`;s+=a.e.length;return r}).join('');
+document.getElementById('nav').innerHTML='<a href="#trailer">Trailer</a><a href="#who">Who is who</a><a href="#condo">The condo</a><a href="#style">The style</a><a href="#persian">Persian</a><a href="#rhythm">Comedy rhythm</a>'+acts.map(a=>{const r=`<a href="#${a.id}">${a.t}, ${s} to ${s+a.e.length-1}</a>`;s+=a.e.length;return r}).join('');
 }
 </script>
 </body>
